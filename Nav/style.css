@@ -1,0 +1,85 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #000;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+}
+
+.main {
+    height: 100%;
+    width: 100%;
+    background-image: url(https://images.unsplash.com/photo-1631479290037-97d776982ea4?q=80&w=1108&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position: center;
+    text-transform: uppercase;   
+}
+
+.nav {
+    height: 10%;
+    width: 100%;
+    /* background-color: rgb(248, 218, 123); */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    color: #fff;
+
+}
+
+.nav h2 {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.nav i {
+    font-size: 30px;
+}
+
+.full {
+    height: 100%;
+    width: 40%;
+    background-color: rgba(255, 255, 255, 0.461);
+    position: absolute;
+    top: 0;
+    right: -40%;
+    backdrop-filter: blur(10px);
+    padding: 130px 50px;
+}
+
+.full h4 {
+    font-size: 45px;
+    font-weight:lighter;
+    color: #000000;
+    margin-bottom: 25px;
+}
+.full i{
+    font-size: 25px;
+    color: #000000;
+    position: absolute;
+    top: 10%;
+    right: 10%;
+    cursor: pointer;
+    font-weight: bold;
+    padding: 5px;
+    /* background-color: #ffffffaf; */
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    cursor: pointer;
+}

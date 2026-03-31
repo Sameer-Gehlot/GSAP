@@ -1,0 +1,55 @@
+*{
+  margin:  0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+body {
+   
+    background-color: #000;
+}
+main {
+    height: 100%;
+    width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+}
+.cursor {
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background-color: #fff;
+    position: fixed;
+    z-index: 9;
+}
+.img {
+    height: 30vw;
+    width: 30vw;
+    object-fit: cover;
+    background-color: deeppink;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+  
+}
+.over {
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: transparent;
+    z-index: 4;
+ }
+
+.img img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
